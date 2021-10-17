@@ -35,14 +35,21 @@ For the first presentation, our group decided to design a prototype for our appl
 Thus, we decided to design a 3D version of the central library so users can have an immersive experience with the university as well as increase user interaction. Since our target audience is those international students who cannot come to university due to COVID19.
 
 ### User evaluations summary & pictures
-We are using both heuristic evaluation and design walkthrough to do the evaluation. Design walkthrough can let us have a better understanding about whether users face anything problems when doing the task, and heuristic evaluation can help us identified usability issues quicker as well  as gathering user feedbacks. 
+We are using both heuristic evaluation and design walkthrough to do the evaluation. Design walkthrough can let us have a better understanding about whether users face anything problems when doing the task, and heuristic evaluation can help us identified usability issues quicker as well as gathering user feedbacks. 
 
 After the evaluation and user testing, we found out that we have 3 main issues regarding to our prototype. First, the transition between 2D and 3D scenes is inconsistent. Second, the confusion of using due to lack of instructions. Last, we need a social platform ( or a chat function), which users can communicate with friends and share their thought.
 
 ### Stand up presentation 2
 In this presentation, we showed our 2D prototype as well as some screenshots of the 3D prototype. Also, we collected and summarised the results of user testing and evaluations. However, we haven’t finished the prototype for a social platform for student to share their idea or chat with each other. After the presentation, tutors asked us about some functions of our application and why we think it works for the user. They also introduced us to a similar application called gather.town, which we can use to test some functions of our application and see how users feel about it.
 
-We got some feedback from users and tutors, which we decided to look into it and make some changes for our final prototype.
+We got some feedback from users and tutors, which we decided to look into it and make some changes for our final prototype as following.
+1. Add a loading page and button to connect 2D and 3D prototype in order to make the transition more consistent.
+2. Using gather.town to test to social part of the platform since we only have the prototype.
+3. Finished the social platform prototype.
+4. Add avatar to 3D model.
+5. Add communication function to 3D model. 
+
+
 
 ## Reference
 
