@@ -8,11 +8,12 @@ In particular, the implementation of this policy has a negative impact on the ma
 
 ## Process
 ### Target audience
+In order to pinpoint the target users in a project, exploratory data analysis is required. The different types are divided into groups and then target users are selected within these groups. The needs of the different users and the product features are compared to find the users that best match the desired attributes [1]. In this process, we defined the group of target users first as the group of UQ students, all of whom have been affected in some way by the effects of Covid-19. Especially for international students in other countries, the lack of opportunity to experience study life on a real campus and meet fellow students is also a pain point that this group of people needs to address. These pain points are highly relevant to the functionality of our project, so this group of people is the main target audience.
 
 ### Interview 
 ### Existing products
 ### Requirements
-
+![Requirements](https://github.com/Lucyginger/DECO3500.git/img/Requirements.jpg)
 ### Low fidelity prototype
 ### Stand up presentation 1
 ### Stand up presentation 2
