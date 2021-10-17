@@ -19,6 +19,9 @@ In order to pinpoint the target users in a project, exploratory data analysis is
 
 ![storyboard](https://user-images.githubusercontent.com/74199226/137613270-786b28c7-daf8-46e9-9f35-7f3aef1df677.png)
 
+### Solution space
+We are purposing a solution for those international students who feel hard to make friends via online courses, and want to have some study buddies. The main objective of the solution is to provide a welcoming social atmosphere and equal social opportunities for international students. It helps them to interact and communicate better with their classmates and friends and to build up a good relationship with each other.
+
 ### Existing products
 According to research paper “Real Walking on a Virtual Campus: a VR-based Multimedia Visualization and Interaction System” Zhen li et al [11], they present a VR walking system that contains a huge virtual campus which combines stereo sound, animations and 3D model. Users are free to interact with all types of multimedia data in the virtual campus without any limitations in terms of dimensions and physical boundaries. We think this existing game could be useful as a reference to our further design. This could effectively solve the problem space which is helping people to relieve social anxiety and depression during covid-19 period.
 
@@ -28,6 +31,11 @@ Moreover, animal crossing is a video game released during the pandemic, which ai
 ![requirements](https://user-images.githubusercontent.com/74199226/137612322-60a160b3-33dc-4206-932e-21248694b268.jpg)
 ### Low fidelity prototype
 ![Low fidelity prototype](https://user-images.githubusercontent.com/74199226/137612403-5addd3e8-e6f1-477f-9467-95136b69e822.jpg)
+
+### Limitation
+From the user's perspective, users may not feel our project is useful for them to make new friends or the functions of the application is not attractive compared to other similar existing applications. In order to achieve our project goals, we should make sure our project is effective enough to solve the problem of having distance from fellow students.
+
+On the other hand, we might faced some technical issues, such as we cannot make sure user 
 
 ### Stand up presentation 1
 For the first presentation, our group decided to design a prototype for our application in 2D. This is due to 3D is a bit hard to draw, and none of our team members has done that before. Also, a 3D headset is expensive for our target audience (international students), and some people might have 3D motion sickness. However, tutors give us some inspiration as well as introduce us to Mozilla Hub after the presentation, which we can create a 3D environment without any headset. Moreover, this can make our idea differentiated from other existing applications.
@@ -48,6 +56,8 @@ We got some feedback from users and tutors, which we decided to look into it and
 3. Finished the social platform prototype.
 4. Add avatar to 3D model.
 5. Add communication function to 3D model. 
+
+### Summary
 
 
 
