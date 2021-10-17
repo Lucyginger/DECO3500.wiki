@@ -29,15 +29,15 @@ Moreover, animal crossing is a video game released during the pandemic, which ai
 ### Low fidelity prototype
 ![Low fidelity prototype](https://user-images.githubusercontent.com/74199226/137612403-5addd3e8-e6f1-477f-9467-95136b69e822.jpg)
 
-### User evaluations summary & pictures
-We are using both heuristic evaluation and design walkthrough to do the evaluation. Design walkthrough can let us have a better understanding about whether users face anything problems when doing the task, and heuristic evaluation can help us identified usability issues quicker as well  as gathering user feedbacks. 
-
-After the evaluation and user testing, we found out that we have 3 main issues regarding to our prototype. First, the transition between 2D and 3D scenes is inconsistent. Second, the confusion of using due to lack of instructions. Last, we need a social platform ( or a chat function), which users can communicate with friends and share their thought.
-
 ### Stand up presentation 1
 For the first presentation, our group decided to design a prototype for our application in 2D. This is due to 3D is a bit hard to draw, and none of our team members has done that before. Also, a 3D headset is expensive for our target audience (international students), and some people might have 3D motion sickness. However, tutors give us some inspiration as well as introduce us to Mozilla Hub after the presentation, which we can create a 3D environment without any headset. Moreover, this can make our idea differentiated from other existing applications.
 
 Thus, we decided to design a 3D version of the central library so users can have an immersive experience with the university as well as increase user interaction. Since our target audience is those international students who cannot come to university due to COVID19.
+
+### User evaluations summary & pictures
+We are using both heuristic evaluation and design walkthrough to do the evaluation. Design walkthrough can let us have a better understanding about whether users face anything problems when doing the task, and heuristic evaluation can help us identified usability issues quicker as well  as gathering user feedbacks. 
+
+After the evaluation and user testing, we found out that we have 3 main issues regarding to our prototype. First, the transition between 2D and 3D scenes is inconsistent. Second, the confusion of using due to lack of instructions. Last, we need a social platform ( or a chat function), which users can communicate with friends and share their thought.
 
 ### Stand up presentation 2
 In this presentation, we showed our 2D prototype as well as some screenshots of the 3D prototype. Also, we collected and summarised the results of user testing and evaluations. However, we haven’t finished the prototype for a social platform for student to share their idea or chat with each other. After the presentation, tutors asked us about some functions of our application and why we think it works for the user. They also introduced us to a similar application called gather.town, which we can use to test some functions of our application and see how users feel about it.
