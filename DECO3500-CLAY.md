@@ -1,8 +1,10 @@
 # Welcome to Team CLAY wiki!
 
 ## Conference poster & Promotional material
-The instruction is at the [README](README.md)
+
 ## Link to prototype
+The instruction is at the [README](DECO3500/README.md)
+
 [Link to prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
 
 [Link to prototype](https://www.figma.com/file/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=0%3A1)
