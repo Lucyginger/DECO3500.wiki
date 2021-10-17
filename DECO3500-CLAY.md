@@ -2,21 +2,40 @@
 
 ## Conference poster & Promotional material
 ## Link to prototype
+[Link to prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
+
+[Link to prototype](https://www.figma.com/file/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=0%3A1)
 ## Problem and opportunity space
 In the global environment of the COVID-19 pandemic, the government has sought to reduce the spread of the virus through social distancing, and these social distance control requirements have made it impossible to maintain a normal life and have largely lost normal social interaction [2].
 In particular, the implementation of this policy has a negative impact on the majority of school students, especially international students. International students would have been able to study and experience life at a university in a different country. However, due to the popularity of Covid-19, these opportunities have been lost. Most courses have been converted to online courses. They have little opportunity to meet and become friends with their fellow students. International students who have lost the opportunity to socialise are mostly left alone to solve problems with their coursework and gradually build up more and more pressure to study [3]. These pressures build up and are translated into more severe social anxiety. The desire to find social connections in the same field and to relieve the social demands of studying alone at home becomes a priority.
 
 ## Process
+### Research
 ### Target audience
 In order to pinpoint the target users in a project, exploratory data analysis is required. The different types are divided into groups and then target users are selected within these groups. The needs of the different users and the product features are compared to find the users that best match the desired attributes [1]. In this process, we defined the group of target users first as the group of UQ students, all of whom have been affected in some way by the effects of Covid-19. Especially for international students in other countries, the lack of opportunity to experience study life on a real campus and meet fellow students is also a pain point that this group of people needs to address. These pain points are highly relevant to the functionality of our project, so this group of people is the main target audience.
 
-### Interview 
 ### Existing products
-### Requirements
-![Requirements](https://github.com/Lucyginger/DECO3500.git/img/Requirements.jpg)
+According to research paper “Real Walking on a Virtual Campus: a VR-based Multimedia Visualization and Interaction System” Zhen li et al [11], they present a VR walking system that contains a huge virtual campus which combines stereo sound, animations and 3D model. Users are free to interact with all types of multimedia data in the virtual campus without any limitations in terms of dimensions and physical boundaries. We think this existing game could be useful as a reference to our further design. This could effectively solve the problem space which is helping people to relieve social anxiety and depression during covid-19 period.
+
+Moreover, animal crossing is a video game released during the pandemic, which aims for people who are stressed, lonely and bored [12]. Animal crossing also added some social elements, such as visiting your friends' island, which creates an environment for people to communicate and connect with friends while the pandemic [14]. Thus, animal crossing can be an idea for us to develop our casual game that has social elements.
+### Requirements & Interview results
+[Miro link](https://miro.com/app/board/o9J_lyaRq1M=/)
+![requirements](https://user-images.githubusercontent.com/74199226/137612322-60a160b3-33dc-4206-932e-21248694b268.jpg)
 ### Low fidelity prototype
+![Low fidelity prototype](https://user-images.githubusercontent.com/74199226/137612403-5addd3e8-e6f1-477f-9467-95136b69e822.jpg)
+
 ### Stand up presentation 1
+For the first presentation, our group decided to design a prototype for our application in 2D. This is due to 3D is a bit hard to draw, and none of our team members has done that before. Also, a 3D headset is expensive for our target audience (international students), and some people might have 3D motion sickness. However, tutors give us some inspiration as well as introduce us to Mozilla Hub after the presentation, which we can create a 3D environment without any headset. Moreover, this can make our idea differentiated from other existing applications.
+
+Thus, we decided to design a 3D version of the central library so users can have an immersive experience with the university as well as increase user interaction. Since our target audience is those international students who cannot come to university due to COVID19.
+
+### User evaluations summary & pictures
+We are using both heuristic evaluation and design walkthrough to do the evaluation. Design walkthrough can let us have a better understanding about whether users face anything problems when doing the task, and heuristic evaluation can help us identified usability issues quicker as well  as gathering user feedbacks. 
 ### Stand up presentation 2
+In this presentation, we showed our 2D prototype as well as some screenshots of the 3D prototype. Also, we collected and summarised the results of user testing and evaluations. However, we haven’t finished the prototype for a social platform for student to share their idea or chat with each other. After the presentation, tutors asked us about some functions of our application and why we think it works for the user. They also introduced us to a similar application called gather.town, which we can use to test some functions of our application and see how users feel about it.
+
+We got some feedback from users and tutors, which we decided to look into it and make some changes for our final prototype.
+
 ## Reference
 
 
