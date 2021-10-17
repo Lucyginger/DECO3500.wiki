@@ -32,11 +32,6 @@ Moreover, animal crossing is a video game released during the pandemic, which ai
 ### Low fidelity prototype
 ![Low fidelity prototype](https://user-images.githubusercontent.com/74199226/137612403-5addd3e8-e6f1-477f-9467-95136b69e822.jpg)
 
-### Limitation
-From the user's perspective, users may not feel our project is useful for them to make new friends or the functions of the application is not attractive compared to other similar existing applications. In order to achieve our project goals, we should make sure our project is effective enough to solve the problem of having distance from fellow students.
-
-On the other hand, we might faced some technical issues, such as we cannot make sure user 
-
 ### Stand up presentation 1
 For the first presentation, our group decided to design a prototype for our application in 2D. This is due to 3D is a bit hard to draw, and none of our team members has done that before. Also, a 3D headset is expensive for our target audience (international students), and some people might have 3D motion sickness. However, tutors give us some inspiration as well as introduce us to Mozilla Hub after the presentation, which we can create a 3D environment without any headset. Moreover, this can make our idea differentiated from other existing applications.
 
@@ -57,7 +52,10 @@ We got some feedback from users and tutors, which we decided to look into it and
 4. Add avatar to 3D model.
 5. Add communication function to 3D model. 
 
-### Summary
+### Limitation
+From the user's perspective, users may not feel our project is useful for them to make new friends or the functions of the application is not attractive compared to other similar existing applications. In order to achieve our project goals, we should make sure our project is effective enough to solve the problem of having distance from fellow students.
+
+On the other hand, we might faced some technical issues, such as some of the elements in UQ library is not the same as we expected and we cannot interact with the items inside 3D model.
 
 
 
