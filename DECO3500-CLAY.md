@@ -3,7 +3,7 @@
 ## Conference poster & Promotional material
 
 ## Link to prototype
-The instruction is at README.md
+The instruction is at README.md.
 
 [Link to prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
 
