@@ -11,8 +11,13 @@ In particular, the implementation of this policy has a negative impact on the ma
 
 ## Process
 ### Research
+[Google Doc Link](https://docs.google.com/document/d/1FSg-9Q25aJCGwzAp-SlSh-2jlA-XGEBhXoaDxE8gcAc/edit#)
 ### Target audience
 In order to pinpoint the target users in a project, exploratory data analysis is required. The different types are divided into groups and then target users are selected within these groups. The needs of the different users and the product features are compared to find the users that best match the desired attributes [1]. In this process, we defined the group of target users first as the group of UQ students, all of whom have been affected in some way by the effects of Covid-19. Especially for international students in other countries, the lack of opportunity to experience study life on a real campus and meet fellow students is also a pain point that this group of people needs to address. These pain points are highly relevant to the functionality of our project, so this group of people is the main target audience.
+
+![user](https://user-images.githubusercontent.com/74199226/137613241-d5820f5a-1ff7-47c9-9380-e62688f01639.png)
+
+![storyboard](https://user-images.githubusercontent.com/74199226/137613270-786b28c7-daf8-46e9-9f35-7f3aef1df677.png)
 
 ### Existing products
 According to research paper “Real Walking on a Virtual Campus: a VR-based Multimedia Visualization and Interaction System” Zhen li et al [11], they present a VR walking system that contains a huge virtual campus which combines stereo sound, animations and 3D model. Users are free to interact with all types of multimedia data in the virtual campus without any limitations in terms of dimensions and physical boundaries. We think this existing game could be useful as a reference to our further design. This could effectively solve the problem space which is helping people to relieve social anxiety and depression during covid-19 period.
@@ -31,6 +36,8 @@ Thus, we decided to design a 3D version of the central library so users can have
 
 ### User evaluations summary & pictures
 We are using both heuristic evaluation and design walkthrough to do the evaluation. Design walkthrough can let us have a better understanding about whether users face anything problems when doing the task, and heuristic evaluation can help us identified usability issues quicker as well  as gathering user feedbacks. 
+
+After the evaluation and user testing, we found out that we have 3 main issues regarding to our prototype. First, the transition between 2D and 3D scenes is inconsistent. Second, the confusion of using due to lack of instructions. Last, we need a social platform ( or a chat function), which users can communicate with friends and share their thought.
 ### Stand up presentation 2
 In this presentation, we showed our 2D prototype as well as some screenshots of the 3D prototype. Also, we collected and summarised the results of user testing and evaluations. However, we haven’t finished the prototype for a social platform for student to share their idea or chat with each other. After the presentation, tutors asked us about some functions of our application and why we think it works for the user. They also introduced us to a similar application called gather.town, which we can use to test some functions of our application and see how users feel about it.
 
