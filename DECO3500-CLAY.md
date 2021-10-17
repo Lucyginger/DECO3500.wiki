@@ -1,6 +1,7 @@
 # Welcome to Team CLAY wiki!
 
 ## Conference poster & Promotional material
+The instruction is at the [README](README.md)
 ## Link to prototype
 [Link to prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
 
@@ -61,10 +62,15 @@ On the other hand, we might faced some technical issues, such as some of the ele
 
 ## Reference
 [1]	N. Morina, A. Kip, T. H. Hoppen, S. Priebe, and T. Meyer, “Potential impact of physical distancing on physical and mental health: a 1. rapid narrative umbrella review of meta-analyses on the link between social connection and health,” BMJ Open, vol. 11, no. 3, p. e042335, Mar. 2021, doi: 10.1136/bmjopen-2020-042335.
+
 [2]	 D. Nambiar, “The impact of online learning during COVID-19: students’ and,” p. 12.
+
 [3]	 S. Elling, “Evaluating website quality five studies on user-focused evaluation methods: proefschrift.” Utrecht: LOT, 2012.
+
 [4]	Z. Li, D. Xu, and Y. Zhang, "Real walking on a virtual campus." Proceedings Of The 3Rd International Conference On Cryptography, Security And Privacy - ICCSP '19, 261-266. doi: 10.1145/3309074.3309112
+
 [5]	S. Richtmyer, "Animal Crossing's Massive Popularity ISN'T Just Because Of Quarantines", Screen Rant, Aug 25, 2020. [Online]. Accessed on: 2 Sep, 2021. Available: https://screenrant.com/animal-crossing-new-horizons-really-good-why-popular/ 
+
 [6]	I. Khan, " Why Animal Crossing Is the Game for the Coronavirus Moment", The New York Time, July 4, 2020. [Online]. Accessed on: Sep 2, 2021. Available:https://www.nytimes.com/2020/04/07/arts/animal-crossing-covid-coronavirus-popularity-millennials.html
 
 
