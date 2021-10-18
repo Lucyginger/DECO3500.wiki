@@ -4,7 +4,10 @@
 
 ## Prototype
 ### Link
-This is the prototype for our project, which included a 2D prototype for most of the page and a 3D model for the central library. For a detailed instruction of prototype, please head to README.md.
+This is the prototype for our project, which included a 2D prototype for most of the page and a 3D model for the central library. 
+
+
+For a detailed instruction of prototype, please head to README.md.
 
 * [Prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
 
