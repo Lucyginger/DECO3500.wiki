@@ -14,6 +14,14 @@ This is the prototype for our project, which included a 2D prototype for most of
 ### Screenshot of 3D model
 This part is screenshots for some social functions that we cannot implement into our 3D model, because of the limit time frame.
 
+* Chat with everyone in the library
+
+![Chatting with people in the library](https://user-images.githubusercontent.com/74199226/137689596-aaf9edab-df1c-451b-b31a-e31fc7fa3ea7.png)
+![Chatting with people in the library](https://user-images.githubusercontent.com/74199226/137689590-3ac97b4d-59be-4b75-8e65-6a020589be1f.png)
+*  Private chat with your friends
+
+![Chatting with friends](https://user-images.githubusercontent.com/74199226/137689621-f5b33044-bea9-4c82-8f32-4614f9f8889d.png)
+
 
 ## Problem and opportunity space
 In the global environment of the COVID-19 pandemic, the government has sought to reduce the spread of the virus through social distancing, and these social distance control requirements have made it impossible to maintain a normal life and have largely lost normal social interaction [1].
@@ -21,6 +29,15 @@ In particular, the implementation of this policy has a negative impact on the ma
 
 ## Process
 ### Research
+We did our research in a few different directions:
+* Target audience
+* User research method
+* Existing products
+* The advantages of co-study
+* 2D and 3D
+* Online learning
+* Social
+
 [Google Doc Link](https://docs.google.com/document/d/1FSg-9Q25aJCGwzAp-SlSh-2jlA-XGEBhXoaDxE8gcAc/edit#)
 ### Target audience
 In order to pinpoint the target users in a project, exploratory data analysis is required. The different types are divided into groups and then target users are selected within these groups. The needs of the different users and the product features are compared to find the users that best match the desired attributes [3]. In this process, we defined the group of target users first as the group of UQ students, all of whom have been affected in some way by the effects of Covid-19. Especially for international students in other countries, the lack of opportunity to experience study life on a real campus and meet fellow students is also a pain point that this group of people needs to address. These pain points are highly relevant to the functionality of our project, so this group of people is the main target audience.
