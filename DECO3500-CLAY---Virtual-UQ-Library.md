@@ -4,7 +4,7 @@
 
 ## Prototype
 ### Link
-This is the prototype for our project, which included a 2D prototype for most of the page and a 3D model for the central library. For the a instruction of prototype, please head to README.md.
+This is the prototype for our project, which included a 2D prototype for most of the page and a 3D model for the central library. For the an instruction of prototype, please head to README.md.
 
 * [Prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
 
@@ -69,6 +69,8 @@ From the user's perspective, users may not feel our project is useful for them t
 
 On the other hand, we might faced some technical issues, such as some of the elements in UQ library is not the same as we expected and we cannot interact with the items inside 3D model.
 
+## Team Collaboration
+We are a team of 5 people, which included 4 internal students and 1 external students. We used WeChat and Zoom as our main communication and discuss platform as well as the studio session for face to face discussion. We allocated the work based on personal interested and passion, and we displayed it in the issues part. Also, we also add our name to label for members to see their tasks easier. 
 
 
 ## Reference
