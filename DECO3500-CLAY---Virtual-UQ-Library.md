@@ -2,12 +2,19 @@
 
 ## Conference poster & Promotional material
 
-## Link to prototype
-The instruction is at README.md.
+## Prototype
+### Link
+This is the prototype for our project, which included a 2D prototype for most of the page and a 3D model for the central library. For the a instruction of prototype, please head to README.md.
 
-[Link to prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
+* [Prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
 
-[Link to prototype](https://www.figma.com/file/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=0%3A1)
+* [Prototype](https://www.figma.com/file/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=0%3A1)
+
+* [3D model](https://youtu.be/NvMJNQ1_meI)
+### Screenshot of 3D model
+This part is screenshots for some social functions that we cannot implement into our 3D model, because of the limit time frame.
+
+
 ## Problem and opportunity space
 In the global environment of the COVID-19 pandemic, the government has sought to reduce the spread of the virus through social distancing, and these social distance control requirements have made it impossible to maintain a normal life and have largely lost normal social interaction [1].
 In particular, the implementation of this policy has a negative impact on the majority of school students, especially international students. International students would have been able to study and experience life at a university in a different country. However, due to the popularity of Covid-19, these opportunities have been lost. Most courses have been converted to online courses. They have little opportunity to meet and become friends with their fellow students. International students who have lost the opportunity to socialise are mostly left alone to solve problems with their coursework and gradually build up more and more pressure to study [2]. These pressures build up and are translated into more severe social anxiety. The desire to find social connections in the same field and to relieve the social demands of studying alone at home becomes a priority.
@@ -18,8 +25,10 @@ In particular, the implementation of this policy has a negative impact on the ma
 ### Target audience
 In order to pinpoint the target users in a project, exploratory data analysis is required. The different types are divided into groups and then target users are selected within these groups. The needs of the different users and the product features are compared to find the users that best match the desired attributes [3]. In this process, we defined the group of target users first as the group of UQ students, all of whom have been affected in some way by the effects of Covid-19. Especially for international students in other countries, the lack of opportunity to experience study life on a real campus and meet fellow students is also a pain point that this group of people needs to address. These pain points are highly relevant to the functionality of our project, so this group of people is the main target audience.
 
+#### User scenario
 ![user](https://user-images.githubusercontent.com/74199226/137613241-d5820f5a-1ff7-47c9-9380-e62688f01639.png)
 
+#### User Story
 ![storyboard](https://user-images.githubusercontent.com/74199226/137613270-786b28c7-daf8-46e9-9f35-7f3aef1df677.png)
 
 ### Solution space
