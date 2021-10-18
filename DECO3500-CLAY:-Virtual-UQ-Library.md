@@ -3,12 +3,15 @@
 ## Conference poster & Promotional material
 
 ## Prototype
-### Link
+### Introduction
 This is the prototype for our project, which included a 2D prototype for most of the page and a 3D model for the central library. 
+Virtual UQ Library is a mobile-based application design for UQ students, which allows users to have another platform to make friends besides online courses as well as find some study buddies. The home page is a map combined with UQ elements, such as UQ signs, colour and buildings. We connected those elements to our 4 main functions, study room (library), movie together, social platform and minigame. Moreover, we built a 3D model for the central library to give the user an immersive experience.
 
-
-For a detailed instruction of prototype, please head to README.md.
-
+* Study room (library): The study room is for co-study, users can join other people to study together, create the study atmosphere to increase study efficiency. We also have a 3D version of the central library so users can have a better experience and get a chance to walk around the library online if they cannot come to uni.
+* Watch movie: Every Friday is a movie day that users can watch a movie together with everyone. There is a poll for users to decide the movie each week. Moreover, we have screen bullet functions that users can share their thought while watching a movie with other people.
+* Minigame: Playing game is a good way to get to know others, which game function is for the ice break. We are choosing Pictionary as our mini-game.
+* Social platform: This is a place for users to share their thought and find someone who shares the same interest. Also, there will be a ranking board to motivate users.
+### Link
 * [Prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
 
 * [Prototype on Figma](https://www.figma.com/file/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=0%3A1)
