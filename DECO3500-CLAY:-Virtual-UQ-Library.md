@@ -93,7 +93,7 @@ From the user's perspective, users may not feel our project is useful for them t
 On the other hand, we might face some technical issues, such as some of the elements in the UQ library is not the same as we expected and we cannot interact with the items inside the 3D model.
 
 ## Team Collaboration
-We are a team of 5 people, which included 4 internal students and 1 external students. We used WeChat and Zoom as our main communication and discuss platform as well as the studio session for face to face discussion. We allocated the work based on personal interested and passion, and we displayed it in the issues part. Also, we add our name to label for members to see their tasks easier. 
+We are a team of 5 people, which included 4 internal students and 1 external students. We used WeChat and Zoom as our main communication and discuss platform as well as the studio session for face to face discussion. We allocated the work based on personal interested and passion, and we displayed it in the issues part (Github). Also, we add our name to label for members to see their tasks easier. 
 
 
 ## Reference
