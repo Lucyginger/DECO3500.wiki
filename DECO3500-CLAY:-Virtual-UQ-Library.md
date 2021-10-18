@@ -1,6 +1,10 @@
 # Welcome to Team CLAY wiki!
 
 ## Conference poster & Promotional material
+### Poster
+![Poster](https://user-images.githubusercontent.com/74199226/137743907-91738f28-4f19-446d-b852-3520c3efcb3d.png)
+
+### Kickstart video
 
 ## Prototype
 ### Introduction
