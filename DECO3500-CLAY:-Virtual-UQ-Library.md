@@ -33,9 +33,13 @@ This part is screenshots for some social functions that we cannot implement into
 In the global environment of the COVID-19 pandemic, the government has sought to reduce the spread of the virus through social distancing, and these social distance control requirements have made it impossible to maintain a normal life and have largely lost normal social interaction [1].
 In particular, the implementation of this policy has a negative impact on the majority of school students, especially international students. International students would have been able to study and experience life at a university in a different country. However, due to the popularity of Covid-19, these opportunities have been lost. Most courses have been converted to online courses. They have little opportunity to meet and become friends with their fellow students. International students who have lost the opportunity to socialise are mostly left alone to solve problems with their coursework and gradually build up more and more pressure to study [2]. These pressures build up and are translated into more severe social anxiety. The desire to find social connections in the same field and to relieve the social demands of studying alone at home becomes a priority.
 
+## Solution space
+We are purposing a solution for those international students who feel hard to make friends via online courses, and want to have some study buddies. The main objective of the solution is to provide a welcoming social atmosphere and equal social opportunities for international students. It helps them to interact and communicate better with their classmates and friends and to build up a good relationship with each other.
+
+This is a mobile-based application for UQ students, which combined 2D and 3D environments for users to have an immersive experience.
 ## Process
 ### Research
-We did our research in a few different directions:
+We did our research in a few different directions as following dot points, and you can see a detailed document at [Google Doc].(https://docs.google.com/document/d/1FSg-9Q25aJCGwzAp-SlSh-2jlA-XGEBhXoaDxE8gcAc/edit#)
 * Target audience
 * User research method
 * Existing products
@@ -44,7 +48,6 @@ We did our research in a few different directions:
 * Online learning
 * Social
 
-[Google Doc Link](https://docs.google.com/document/d/1FSg-9Q25aJCGwzAp-SlSh-2jlA-XGEBhXoaDxE8gcAc/edit#)
 ### Target audience
 In order to pinpoint the target users in a project, exploratory data analysis is required. The different types are divided into groups and then target users are selected within these groups. The needs of the different users and the product features are compared to find the users that best match the desired attributes [3]. In this process, we defined the group of target users first as the group of UQ students, all of whom have been affected in some way by the effects of Covid-19. Especially for international students in other countries, the lack of opportunity to experience study life on a real campus and meet fellow students is also a pain point that this group of people needs to address. These pain points are highly relevant to the functionality of our project, so this group of people is the main target audience.
 
@@ -53,9 +56,6 @@ In order to pinpoint the target users in a project, exploratory data analysis is
 
 #### User Story
 ![storyboard](https://user-images.githubusercontent.com/74199226/137613270-786b28c7-daf8-46e9-9f35-7f3aef1df677.png)
-
-### Solution space
-We are purposing a solution for those international students who feel hard to make friends via online courses, and want to have some study buddies. The main objective of the solution is to provide a welcoming social atmosphere and equal social opportunities for international students. It helps them to interact and communicate better with their classmates and friends and to build up a good relationship with each other.
 
 ### Requirements & Interview results
 The following screenshot is the summary of the interviews and the requirements for the project we have defined after research and interviews with the target users. Also, this is the link to our [Miro Board](https://miro.com/app/board/o9J_lyaRq1M=/).
@@ -100,11 +100,6 @@ We are a team of 5 people, which included 4 internal students and 1 external stu
 
 [3]	 S. Elling, “Evaluating website quality five studies on user-focused evaluation methods: proefschrift.” Utrecht: LOT, 2012.
 
-[4]	Z. Li, D. Xu, and Y. Zhang, "Real walking on a virtual campus." Proceedings Of The 3Rd International Conference On Cryptography, Security And Privacy - ICCSP '19, 261-266. doi: 10.1145/3309074.3309112
-
-[5]	S. Richtmyer, "Animal Crossing's Massive Popularity ISN'T Just Because Of Quarantines", Screen Rant, Aug 25, 2020. [Online]. Accessed on: 2 Sep, 2021. Available: https://screenrant.com/animal-crossing-new-horizons-really-good-why-popular/ 
-
-[6]	I. Khan, " Why Animal Crossing Is the Game for the Coronavirus Moment", The New York Time, July 4, 2020. [Online]. Accessed on: Sep 2, 2021. Available:https://www.nytimes.com/2020/04/07/arts/animal-crossing-covid-coronavirus-popularity-millennials.html
 
 
 
