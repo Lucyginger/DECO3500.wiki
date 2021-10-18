@@ -8,7 +8,7 @@ This is the prototype for our project, which included a 2D prototype for most of
 
 * [Prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
 
-* [Prototype](https://www.figma.com/file/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=0%3A1)
+* [Prototype on Figma](https://www.figma.com/file/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=0%3A1)
 
 * [3D model](https://youtu.be/NvMJNQ1_meI)
 ### Screenshot of 3D model
@@ -51,10 +51,6 @@ In order to pinpoint the target users in a project, exploratory data analysis is
 ### Solution space
 We are purposing a solution for those international students who feel hard to make friends via online courses, and want to have some study buddies. The main objective of the solution is to provide a welcoming social atmosphere and equal social opportunities for international students. It helps them to interact and communicate better with their classmates and friends and to build up a good relationship with each other.
 
-### Existing products
-According to research paper “Real Walking on a Virtual Campus: a VR-based Multimedia Visualization and Interaction System” Zhen li et al [4], they present a VR walking system that contains a huge virtual campus which combines stereo sound, animations and 3D model. Users are free to interact with all types of multimedia data in the virtual campus without any limitations in terms of dimensions and physical boundaries. We think this existing game could be useful as a reference to our further design. This could effectively solve the problem space which is helping people to relieve social anxiety and depression during covid-19 period.
-
-Moreover, animal crossing is a video game released during the pandemic, which aims for people who are stressed, lonely and bored [5]. Animal crossing also added some social elements, such as visiting your friends' island, which creates an environment for people to communicate and connect with friends while the pandemic [6]. Thus, animal crossing can be an idea for us to develop our casual game that has social elements.
 ### Requirements & Interview results
 [Miro link](https://miro.com/app/board/o9J_lyaRq1M=/)
 ![requirements](https://user-images.githubusercontent.com/74199226/137612322-60a160b3-33dc-4206-932e-21248694b268.jpg)
