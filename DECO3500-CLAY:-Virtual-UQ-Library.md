@@ -59,6 +59,7 @@ We are purposing a solution for those international students who feel hard to ma
 
 ### Requirements & Interview results
 [Miro link](https://miro.com/app/board/o9J_lyaRq1M=/)
+
 ![requirements](https://user-images.githubusercontent.com/74199226/137612322-60a160b3-33dc-4206-932e-21248694b268.jpg)
 ### Low fidelity prototype
 ![Low fidelity prototype](https://user-images.githubusercontent.com/74199226/137612403-5addd3e8-e6f1-477f-9467-95136b69e822.jpg)
@@ -89,7 +90,7 @@ From the user's perspective, users may not feel our project is useful for them t
 On the other hand, we might faced some technical issues, such as some of the elements in UQ library is not the same as we expected and we cannot interact with the items inside 3D model.
 
 ## Team Collaboration
-We are a team of 5 people, which included 4 internal students and 1 external students. We used WeChat and Zoom as our main communication and discuss platform as well as the studio session for face to face discussion. We allocated the work based on personal interested and passion, and we displayed it in the issues part. Also, we also add our name to label for members to see their tasks easier. 
+We are a team of 5 people, which included 4 internal students and 1 external students. We used WeChat and Zoom as our main communication and discuss platform as well as the studio session for face to face discussion. We allocated the work based on personal interested and passion, and we displayed it in the issues part. Also, we add our name to label for members to see their tasks easier. 
 
 
 ## Reference
