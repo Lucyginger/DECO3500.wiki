@@ -58,7 +58,7 @@ In order to pinpoint the target users in a project, exploratory data analysis is
 We are purposing a solution for those international students who feel hard to make friends via online courses, and want to have some study buddies. The main objective of the solution is to provide a welcoming social atmosphere and equal social opportunities for international students. It helps them to interact and communicate better with their classmates and friends and to build up a good relationship with each other.
 
 ### Requirements & Interview results
-[Miro link](https://miro.com/app/board/o9J_lyaRq1M=/)
+The following screenshot is the summary of the interviews and the requirements for the project we have defined after research and interviews with the target users. Also, this is the link to our [Miro Board](https://miro.com/app/board/o9J_lyaRq1M=/).
 
 ![requirements](https://user-images.githubusercontent.com/74199226/137612322-60a160b3-33dc-4206-932e-21248694b268.jpg)
 ### Low fidelity prototype
