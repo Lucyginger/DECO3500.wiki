@@ -75,9 +75,9 @@ Thus, we decided to design a 3D version of the central library so users can have
 
 ### User evaluations summary & pictures
 #### User evaluations
-We are using both heuristic evaluation and design walkthrough to do the evaluation. Design walkthrough can let us have a better understanding about whether users face anything problems when doing the task, and heuristic evaluation can help us identified usability issues quicker as well as gathering user feedbacks. For the detailed user evaluation, please head to [Google Doc ](https://docs.google.com/document/d/17w425bL981CosrNLlzwPIpkEz3esKjTVeqQUpJO8pmE/edit).
+We are using both heuristic evaluation and design walkthroughs to do the evaluation. Design walkthroughs can let us have a better understanding of whether users face anything problems when doing the task, and heuristic evaluation can help us identified usability issues quicker as well as gathering user feedback. For the detailed user evaluation, please head to [Google Doc ](https://docs.google.com/document/d/17w425bL981CosrNLlzwPIpkEz3esKjTVeqQUpJO8pmE/edit).
 
-After the evaluation and user testing, we found out that we have 3 main issues regarding to our prototype. First, the transition between 2D and 3D scenes is inconsistent. Second, the confusion of using due to lack of instructions. Last, we need a social platform ( or a chat function), which users can communicate with friends and share their thought.
+After the evaluation and user testing, we found out that we have 3 main issues regarding our prototype. First, the transition between 2D and 3D scenes is inconsistent. Second, the confusion of using due to lack of instructions. Last, we need a social platform ( or a chat function), which users can communicate with friends and share their thought.
 
 #### Evaluation pictures
 
