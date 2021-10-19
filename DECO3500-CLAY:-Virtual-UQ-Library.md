@@ -92,9 +92,9 @@ We got some feedback from users and tutors, which we decided to look into it and
 5. Add communication function to 3D model. 
 
 ### Limitation
-From the user's perspective, users may not feel our project is useful for them to make new friends or the functions of the application is not attractive compared to other similar existing applications. In order to achieve our project goals, we should make sure our project is effective enough to solve the problem of having distance from fellow students.
+From the user's perspective, users may not feel our project is useful for them to make new friends or the functions of the application are not attractive compared to other similar existing applications. In order to achieve our project goals, we should make sure our project is effective enough to solve the problem of having distance from fellow students.
 
-On the other hand, we might face some technical issues, such as some of the elements in the UQ library is not the same as we expected and we cannot interact with the items inside the 3D model.
+On the other hand, we might face some technical issues, such as some of the elements in the UQ library are not the same as we expected and we cannot interact with the items inside the 3D model.
 
 ## Team Collaboration
 We are a team of 5 people, which included 4 internal students and 1 external students. We used WeChat and Zoom as our main communication and discuss platform as well as the studio session for face to face discussion. We allocated the work based on personal interested and passion, and we displayed it in the issues part (Github). Also, we add our name to label for members to see their tasks easier. 
