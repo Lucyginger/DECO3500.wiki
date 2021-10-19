@@ -2,7 +2,7 @@
 
 ## Conference poster & Promotional material
 ### Poster
-![Poster](https://user-images.githubusercontent.com/74199226/137832998-7df8da3e-a315-40d7-9dbf-131604dd4b0f.png)
+![Poster](https://user-images.githubusercontent.com/74199226/137834322-55986474-0909-487a-857f-652b95507f36.png)
 
 ### Kickstart video
 
