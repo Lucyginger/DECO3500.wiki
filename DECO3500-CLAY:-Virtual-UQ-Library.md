@@ -18,8 +18,6 @@ Virtual UQ Library is a mobile-based application design for UQ students, which a
 ### Link
 * [Prototype for user testing](https://www.figma.com/proto/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=447%3A3985&scaling=scale-down&page-id=0%3A1&starting-point-node-id=447%3A3985)
 
-* [Prototype on Figma](https://www.figma.com/file/9jDt6JrKnJecJ25v6rwAfq/CLAY-team-library?node-id=0%3A1)
-
 * [3D model](https://youtu.be/NvMJNQ1_meI)
 ### Screenshot of 3D model
 This part is screenshots for some social functions that we cannot implement into our 3D model, because of the limit time frame.
