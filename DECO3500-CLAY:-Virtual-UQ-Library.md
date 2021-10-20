@@ -2,10 +2,11 @@
 
 ## Conference poster & Promotional material
 ### Poster
-![Poster](https://user-images.githubusercontent.com/74199226/137834322-55986474-0909-487a-857f-652b95507f36.png)
+![Poster](https://user-images.githubusercontent.com/74199226/138111399-2c0791c9-c067-4402-aaba-bb5aa85c77aa.png)
+
 
 ### Kickstart video
-
+Click [here](https://youtu.be/IHSybrUh7Ok) to see our kickstart video.
 ## Prototype
 ### Introduction
 This is the prototype for our project, which included a 2D prototype for most of the page and a 3D model for the central library. 
