@@ -91,7 +91,7 @@ We got some feedback from users and tutors, which we decided to look into it and
 5. Add communication function to 3D model. 
 
 ### Final user testing
-The detailed of the final user testing will be in [Google Doc ](https://docs.google.com/document/d/17w425bL981CosrNLlzwPIpkEz3esKjTVeqQUpJO8pmE/edit#heading=h.5did8rjkcnwu).
+The detailed of the final user testing is in the [Google Doc ](https://docs.google.com/document/d/17w425bL981CosrNLlzwPIpkEz3esKjTVeqQUpJO8pmE/edit#heading=h.5did8rjkcnwu).
 
 ### Limitation
 From the user's perspective, users may not feel our project is useful for them to make new friends or the functions of the application are not attractive compared to other similar existing applications. In order to achieve our project goals, we should make sure our project is effective enough to solve the problem of having distance from fellow students.
