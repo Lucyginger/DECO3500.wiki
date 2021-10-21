@@ -80,6 +80,8 @@ After the evaluation and user testing, we found out that we have 3 main issues r
 
 #### Evaluation pictures
 
+![User testing](https://user-images.githubusercontent.com/74199226/138194973-730e3f62-137f-488c-a681-66c762cbd5c1.JPG)
+
 ### Stand up presentation 2
 In this presentation, we showed our 2D prototype as well as some screenshots of the 3D prototype. Also, we collected and summarised the results of user testing and evaluations. However, we haven’t finished the prototype for a social platform for student to share their ideas or chat with each other. After the presentation, tutors asked us about some functions of our application and why we think it works for the user. They also introduced us to a similar application called gather.town, which we can use to test some functions of our application and see how users feel about it.
 
